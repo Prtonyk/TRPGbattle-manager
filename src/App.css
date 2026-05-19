@@ -1,0 +1,277 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f1f3f4;
+}
+
+h1{
+  text-align:center;
+  color:#202124;
+  margin-bottom:30px;
+}
+
+h2{
+  color:#5f6368;
+}
+
+.main-container{
+  padding:30px;
+}
+
+.battle-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+
+  align-items:start;
+}
+
+.side-panel{
+  background:white;
+  padding:20px;
+  border-radius:20px;
+
+  box-shadow:
+  0 1px 3px rgba(0,0,0,.1),
+  0 4px 8px rgba(0,0,0,.08);
+}
+
+.character-card{
+
+  background:white;
+
+  border-radius:16px;
+
+  padding:16px;
+
+  margin-bottom:15px;
+
+  box-shadow:
+  0 1px 2px rgba(0,0,0,.08),
+  0 2px 6px rgba(0,0,0,.08);
+
+  transition:
+  padding .3s,
+  min-height .3s,
+  transform .2s;
+
+  overflow:hidden;
+
+}
+
+.character-card:hover{
+
+  transform:translateY(-2px);
+
+  box-shadow:
+  0 4px 10px rgba(0,0,0,.15);
+
+}
+
+input{
+
+  border:none;
+
+  background:#f1f3f4;
+
+  padding:8px;
+
+  border-radius:8px;
+
+  margin:3px;
+
+}
+
+input:focus{
+
+  outline:none;
+
+  background:#e8f0fe;
+
+}
+
+select{
+
+  border:none;
+
+  background:#f1f3f4;
+
+  padding:8px;
+
+  border-radius:8px;
+
+  margin:3px;
+
+}
+
+button{
+
+  border:none;
+
+  border-radius:20px;
+
+  padding:8px 14px;
+
+  margin:4px;
+
+  background:#1a73e8;
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:.2s;
+
+}
+
+button:hover{
+
+  opacity:.85;
+
+}
+
+.delete-button,
+.endturn-button{
+
+  background:#d93025;
+
+}
+
+.heal-button{
+
+  background:#34a853;
+
+}
+
+.hp-container{
+
+  width:100%;
+
+  height:12px;
+
+  background:#e0e0e0;
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  margin:10px 0;
+
+}
+
+.hp-bar{
+
+  height:100%;
+
+  transition:.5s;
+
+}
+
+.log-box{
+
+  background:white;
+
+  margin-top:20px;
+
+  padding:15px;
+
+  border-radius:20px;
+
+  max-height:300px;
+
+  overflow:auto;
+
+  box-shadow:
+  0 1px 3px rgba(0,0,0,.1);
+
+}
+
+/* ダークモード */
+
+.dark{
+
+  background:#202124;
+
+  color:white;
+
+  min-height:100vh;
+
+}
+
+.dark h1,
+.dark h2{
+
+  color:white;
+
+}
+
+.dark .side-panel{
+
+  background:#303134;
+
+  color:white;
+
+}
+
+.dark .character-card{
+
+  background:#3c4043;
+
+  color:white;
+
+}
+
+.dark .log-box{
+
+  background:#303134;
+
+  color:white;
+
+}
+
+.dark input{
+
+  background:#5f6368;
+
+  color:white;
+
+}
+
+.dark select{
+
+  background:#5f6368;
+
+  color:white;
+
+}
+
+.dark button{
+
+  background:#8ab4f8;
+
+  color:black;
+
+}
+
+.dark .delete-button,
+.dark .endturn-button{
+
+  background:#d93025;
+
+  color:white;
+
+}
+
+.dark .heal-button{
+
+  background:#34a853;
+
+  color:white;
+
+}
+
+.dark .hp-container{
+
+  background:#5f6368;
+
+}
